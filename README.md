@@ -62,7 +62,7 @@ it("string example", () => {
 
 it("file example", async () => {
     const csv = new File(
-      [`name,age\nJohn,20\nDoe,30`;],
+      [`name,age\nJohn,20\nDoe,30`],
       "test.csv",
       {
         type: "text/csv",
