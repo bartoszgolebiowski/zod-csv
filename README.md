@@ -1,3 +1,5 @@
+
+
 # zod-csv
 
 Validation helpers for zod specifically for parsing CSV data. This is particularly useful when dealing with CSV data that needs to be validated before being processed.
@@ -476,7 +478,7 @@ async function processCSVFromUrl(url: string) {
 
 ### `errors.header.errorCode === "MISSING_COLUMN"`
 
-The header is missing from the CSV data.
+One or more expected columns are missing from the CSV header.
 
 ```ts
 
